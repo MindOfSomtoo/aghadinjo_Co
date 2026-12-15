@@ -1,0 +1,13 @@
+{
+  "showFounderPortrait": true,
+  "showFounderName": true,
+  "showFounderTitle": true,
+  "showSecondaryHeroButton": true,
+  "enableStickyNavigation": true,
+  "enableMobileWhatsappButton": true,
+  "showPracticeAreas": true,
+  "showPeople": true,
+  "showInsights": false,
+  "showFaq": true,
+  "showContact": true
+}

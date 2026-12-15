@@ -1,0 +1,14 @@
+{
+  "heroBackgroundColor": "#0b2c24",
+  "heroTextColor": "#f8f5ec",
+  "heroAccentColor": "#d8b66a",
+  "heroMinimumHeight": "760px",
+  "desktopPortraitWidth": "45%",
+  "mobilePortraitMaxHeight": "420px",
+  "portraitAlignment": "bottom",
+  "desktopContentAlignment": "left",
+  "mobileContentAlignment": "center",
+  "heroTypographyScale": 1,
+  "heroBackgroundImage": "",
+  "heroBackgroundOverlay": "linear-gradient(120deg, rgba(4, 27, 21, .15), rgba(4, 27, 21, .66))"
+}

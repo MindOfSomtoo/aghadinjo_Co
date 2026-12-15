@@ -1,0 +1,27 @@
+{
+  "businessName": "Aghadinjo & Co.",
+  "shortName": "Aghadinjo & Co.",
+  "tagline": "Counsel with clarity. Advocacy with purpose.",
+  "location": "Enugu, Nigeria",
+  "address": "39 Zik Avenue, Uwani",
+  "phone": "+234 70 899 5798",
+  "email": "greyham@aghadinjo.com",
+  "whatsappNumber": "2348037179546",
+  "whatsappDefaultMessage": "Hello Aghadinjo & Co., I would like to discuss a legal matter.",
+  "officeHours": "Monday–Friday, 8:30am–5:30pm",
+  "navigation": [
+    { "label": "Expertise", "target": "expertise" },
+    { "label": "Our people", "target": "people" },
+    { "label": "Insights", "target": "insights" },
+    { "label": "Contact", "target": "contact" }
+  ],
+  "hero": {
+    "eyebrow": "Independent Nigerian law firm operating in southeastern Nigeria",
+    "headline": "Decisive counsel for defining moments.",
+    "introduction": "We combine rigorous legal thinking with commercial perspective to protect what matters and move your ambitions forward.",
+    "primaryLabel": "Book a consultation",
+    "primaryTarget": "contact",
+    "secondaryLabel": "Explore our expertise",
+    "secondaryTarget": "expertise"
+  }
+}

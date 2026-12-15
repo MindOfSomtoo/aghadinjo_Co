@@ -1,0 +1,33 @@
+{
+  "practiceAreas": [
+    { "title": "Corporate and Commercial Law", "description": "Practical legal support for governance, transactions, restructuring and day-to-day business decisions." },
+    { "title": "CAC Business Registration", "description": "Business-name and company registration support, filings and related Corporate Affairs Commission processes." },
+    { "title": "Company Incorporation", "description": "End-to-end guidance on company formation, statutory documents and post-incorporation requirements." },
+    { "title": "Corporate Compliance", "description": "Ongoing advice on regulatory obligations, corporate records, filings and governance requirements." },
+    { "title": "Contract Drafting and Review", "description": "Clear, commercially focused drafting, negotiation and review of agreements and contractual risk." },
+    { "title": "Property and Real Estate Law", "description": "Advice on property transactions, development, leases, financing and ownership interests." },
+    { "title": "Property Verification and Due Diligence", "description": "Title, ownership and documentation checks to identify property risks before you commit." },
+    { "title": "Intellectual Property Law", "description": "Protection and enforcement of trademarks, copyright, trade names and other intellectual property." },
+    { "title": "Employment and Labour Law", "description": "Employment documentation, workplace policies, disciplinary matters and labour-dispute advice." },
+    { "title": "Family Law", "description": "Discreet representation and practical guidance for family, matrimonial and related personal matters." },
+    { "title": "Wills and Estate Planning", "description": "Wills, succession planning, probate and estate administration designed around your intentions." },
+    { "title": "Debt Recovery", "description": "Strategic demand, negotiation and enforcement support for the recovery of outstanding debts." },
+    { "title": "Litigation and Dispute Resolution", "description": "Representation in litigation, arbitration, mediation and other civil or commercial disputes." },
+    { "title": "Legal Advisory and Consultations", "description": "Clear, confidential legal advice to help individuals and organisations make informed decisions." }
+  ],
+  "principles": [
+    { "metric": "20+", "label": "Years of combined experience" },
+    { "metric": "14", "label": "Core areas of focused expertise" },
+    { "metric": "100+", "label": "Cases handled" }
+  ],
+  "insights": [
+    { "category": "Corporate advisory", "date": "12 June 2026", "title": "Five board-level decisions that deserve early legal review", "summary": "A practical lens on reducing risk without slowing down growth." },
+    { "category": "Dispute strategy", "date": "28 May 2026", "title": "Resolving commercial disputes before they become operational risk", "summary": "Choosing the right forum and timing for a durable business outcome." },
+    { "category": "Private client", "date": "8 April 2026", "title": "Building a succession plan for the life you actually lead", "summary": "How thoughtful preparation protects families, assets and intentions." }
+  ],
+  "faqs": [
+    { "question": "How do I arrange an initial consultation?", "answer": "Use the consultation form, call the firm, or send a WhatsApp message. We will confirm a convenient time and let you know what information would be useful to share." },
+    { "question": "Which matters does the firm handle?", "answer": "Our principal work spans corporate and commercial law, disputes, real estate and projects, and private-client advisory. We assess every enquiry for fit and conflicts before engagement." },
+    { "question": "Will my enquiry remain confidential?", "answer": "We treat enquiries as confidential. Please avoid sending sensitive documents until we have confirmed our engagement and discussed a secure channel." }
+  ]
+}

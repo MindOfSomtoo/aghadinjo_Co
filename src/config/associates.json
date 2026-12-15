@@ -1,0 +1,5 @@
+[
+  { "id": "Greyham-Ekejiuba-Aghadinjo", "founderReference": true, "imagePath": "images/people/gea400.png", "imageAlt": "Portrait of Greyham Ekejiuba Aghadinjo" },
+  { "id": "amara-okoye", "name": "Amara Okoye", "title": "Legal Assistant", "qualification": "OND", "initials": "AO", "imagePath": "", "imageAlt": "Portrait of Amara Okoye" },
+  { "id": "ezinne-chukwu", "name": "Ezinne Chukwu", "title": "Part Time Associate", "qualification": "LL.B, BL", "initials": "EC", "imagePath": "images/people/EzinneChukwuHeadshot.png", "imageAlt": "Portrait of Ezinne Chukwu" }
+]
